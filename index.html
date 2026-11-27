@@ -23,11 +23,11 @@
                     },
                     colors: {
                         primary: {
-                            50: '#eff6ff',
-                            100: '#dbeafe',
-                            500: '#3b82f6',
-                            600: '#2563eb',
-                            700: '#1d4ed8',
+                            50: '#ecfdf5',
+                            100: '#d1fae5',
+                            500: '#10b981',
+                            600: '#059669',
+                            700: '#047857',
                         }
                     }
                 }
@@ -35,7 +35,7 @@
         }
     </script>
 </head>
-<body class="bg-slate-50 text-slate-800 dark:bg-slate-950 dark:text-slate-100 font-sans antialiased transition-colors duration-300 selection:bg-blue-600 selection:text-white">
+<body class="bg-slate-50 text-slate-800 dark:bg-slate-950 dark:text-slate-100 font-sans antialiased transition-colors duration-300 selection:bg-emerald-600 selection:text-white">
 
     <!-- ==================== NAVBAR ==================== -->
     <header id="navbar" class="fixed top-0 left-0 right-0 z-40 transition-all duration-300 bg-white/80 dark:bg-slate-950/80 backdrop-blur-md border-b border-slate-200/60 dark:border-slate-800/60">
@@ -43,32 +43,32 @@
             <div class="flex items-center justify-between h-16 md:h-20">
                 <!-- Logo / Brand -->
                 <a href="#beranda" class="flex items-center gap-2 group">
-                    <div class="w-10 h-10 rounded-xl bg-gradient-to-tr from-blue-600 to-indigo-500 flex items-center justify-center text-white font-bold text-xl shadow-md group-hover:scale-105 transition-transform">
+                    <div class="w-10 h-10 rounded-xl bg-gradient-to-tr from-emerald-600 to-green-500 flex items-center justify-center text-white font-bold text-xl shadow-md group-hover:scale-105 transition-transform">
                         A
                     </div>
                     <span class="font-bold text-xl tracking-tight text-slate-900 dark:text-white">
-                        Ardi<span class="text-blue-600 dark:text-blue-400">Dev.</span>
+                        Ardi<span class="text-emerald-600 dark:text-emerald-400">Dev.</span>
                     </span>
                 </a>
 
                 <!-- Navigasi Desktop -->
                 <nav class="hidden md:flex items-center space-x-8">
-                    <a href="#beranda" class="text-sm font-medium text-slate-600 hover:text-blue-600 dark:text-slate-300 dark:hover:text-blue-400 transition-colors">Beranda</a>
-                    <a href="#tentang" class="text-sm font-medium text-slate-600 hover:text-blue-600 dark:text-slate-300 dark:hover:text-blue-400 transition-colors">Tentang Saya</a>
-                    <a href="#keahlian" class="text-sm font-medium text-slate-600 hover:text-blue-600 dark:text-slate-300 dark:hover:text-blue-400 transition-colors">Keahlian</a>
-                    <a href="#proyek" class="text-sm font-medium text-slate-600 hover:text-blue-600 dark:text-slate-300 dark:hover:text-blue-400 transition-colors">Proyek</a>
-                    <a href="#kontak" class="text-sm font-medium text-slate-600 hover:text-blue-600 dark:text-slate-300 dark:hover:text-blue-400 transition-colors">Kontak</a>
+                    <a href="#beranda" class="text-sm font-medium text-slate-600 hover:text-emerald-600 dark:text-slate-300 dark:hover:text-emerald-400 transition-colors">Beranda</a>
+                    <a href="#tentang" class="text-sm font-medium text-slate-600 hover:text-emerald-600 dark:text-slate-300 dark:hover:text-emerald-400 transition-colors">Tentang Saya</a>
+                    <a href="#keahlian" class="text-sm font-medium text-slate-600 hover:text-emerald-600 dark:text-slate-300 dark:hover:text-emerald-400 transition-colors">Keahlian</a>
+                    <a href="#proyek" class="text-sm font-medium text-slate-600 hover:text-emerald-600 dark:text-slate-300 dark:hover:text-emerald-400 transition-colors">Proyek</a>
+                    <a href="#kontak" class="text-sm font-medium text-slate-600 hover:text-emerald-600 dark:text-slate-300 dark:hover:text-emerald-400 transition-colors">Kontak</a>
                 </nav>
 
                 <!-- Tombol Aksi (Dark Mode & Mobile Menu) -->
                 <div class="flex items-center gap-3">
                     <!-- Dark Mode Toggle -->
-                    <button id="theme-toggle" aria-label="Ubah Tema" class="p-2.5 rounded-xl bg-slate-100 hover:bg-slate-200 dark:bg-slate-800 dark:hover:bg-slate-700 text-slate-700 dark:text-amber-400 transition-colors focus:outline-none focus:ring-2 focus:ring-blue-500">
+                    <button id="theme-toggle" aria-label="Ubah Tema" class="p-2.5 rounded-xl bg-slate-100 hover:bg-slate-200 dark:bg-slate-800 dark:hover:bg-slate-700 text-slate-700 dark:text-amber-400 transition-colors focus:outline-none focus:ring-2 focus:ring-emerald-500">
                         <i id="theme-icon" class="fas fa-moon text-lg"></i>
                     </button>
 
                     <!-- Tombol CTA Desktop -->
-                    <a href="#kontak" class="hidden sm:inline-flex items-center justify-center px-5 py-2.5 text-sm font-semibold text-white bg-blue-600 hover:bg-blue-700 rounded-xl shadow-sm hover:shadow transition-all">
+                    <a href="#kontak" class="hidden sm:inline-flex items-center justify-center px-5 py-2.5 text-sm font-semibold text-white bg-emerald-600 hover:bg-emerald-700 rounded-xl shadow-sm hover:shadow transition-all">
                         Rekrut Saya
                     </a>
 
@@ -82,11 +82,11 @@
 
         <!-- Dropdown Menu Mobile -->
         <div id="mobile-menu" class="hidden md:hidden bg-white dark:bg-slate-900 border-b border-slate-200 dark:border-slate-800 px-4 pt-2 pb-6 space-y-2 shadow-lg">
-            <a href="#beranda" class="mobile-link block px-4 py-3 rounded-xl text-base font-medium text-slate-700 dark:text-slate-200 hover:bg-blue-50 dark:hover:bg-slate-800 hover:text-blue-600">Beranda</a>
-            <a href="#tentang" class="mobile-link block px-4 py-3 rounded-xl text-base font-medium text-slate-700 dark:text-slate-200 hover:bg-blue-50 dark:hover:bg-slate-800 hover:text-blue-600">Tentang Saya</a>
-            <a href="#keahlian" class="mobile-link block px-4 py-3 rounded-xl text-base font-medium text-slate-700 dark:text-slate-200 hover:bg-blue-50 dark:hover:bg-slate-800 hover:text-blue-600">Keahlian</a>
-            <a href="#proyek" class="mobile-link block px-4 py-3 rounded-xl text-base font-medium text-slate-700 dark:text-slate-200 hover:bg-blue-50 dark:hover:bg-slate-800 hover:text-blue-600">Proyek</a>
-            <a href="#kontak" class="mobile-link block px-4 py-3 rounded-xl text-base font-medium text-slate-700 dark:text-slate-200 hover:bg-blue-50 dark:hover:bg-slate-800 hover:text-blue-600">Kontak</a>
+            <a href="#beranda" class="mobile-link block px-4 py-3 rounded-xl text-base font-medium text-slate-700 dark:text-slate-200 hover:bg-emerald-50 dark:hover:bg-slate-800 hover:text-emerald-600">Beranda</a>
+            <a href="#tentang" class="mobile-link block px-4 py-3 rounded-xl text-base font-medium text-slate-700 dark:text-slate-200 hover:bg-emerald-50 dark:hover:bg-slate-800 hover:text-emerald-600">Tentang Saya</a>
+            <a href="#keahlian" class="mobile-link block px-4 py-3 rounded-xl text-base font-medium text-slate-700 dark:text-slate-200 hover:bg-emerald-50 dark:hover:bg-slate-800 hover:text-emerald-600">Keahlian</a>
+            <a href="#proyek" class="mobile-link block px-4 py-3 rounded-xl text-base font-medium text-slate-700 dark:text-slate-200 hover:bg-emerald-50 dark:hover:bg-slate-800 hover:text-emerald-600">Proyek</a>
+            <a href="#kontak" class="mobile-link block px-4 py-3 rounded-xl text-base font-medium text-slate-700 dark:text-slate-200 hover:bg-emerald-50 dark:hover:bg-slate-800 hover:text-emerald-600">Kontak</a>
         </div>
     </header>
 
@@ -96,19 +96,19 @@
             <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
                 <!-- Kolom Teks Kiri -->
                 <div class="lg:col-span-7 text-center lg:text-left space-y-6">
-                    <div class="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-blue-50 dark:bg-blue-950/60 border border-blue-200 dark:border-blue-800/60 text-blue-700 dark:text-blue-300 text-sm font-medium">
-                        <span class="w-2 h-2 rounded-full bg-green-500 animate-pulse"></span>
+                    <div class="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-emerald-50 dark:bg-emerald-950/60 border border-emerald-200 dark:border-emerald-800/60 text-emerald-700 dark:text-emerald-300 text-sm font-medium">
+                        <span class="w-2 h-2 rounded-full bg-emerald-500 animate-pulse"></span>
                         Tersedia untuk Proyek Freelance & Kolaborasi
                     </div>
 
                     <h1 class="text-4xl sm:text-5xl lg:text-6xl font-extrabold tracking-tight text-slate-900 dark:text-white leading-tight">
-                        Halo, Saya <span class="text-transparent bg-clip-text bg-gradient-to-r from-blue-600 to-indigo-500 dark:from-blue-400 dark:to-indigo-400">Ardiansyah Pratama</span>
+                        Halo, Saya <span class="text-transparent bg-clip-text bg-gradient-to-r from-emerald-600 to-green-500 dark:from-emerald-400 dark:to-green-400">Ardiansyah Pratama</span>
                     </h1>
 
                     <!-- Efek Ketik (Typing Effect) -->
                     <div class="text-xl sm:text-2xl lg:text-3xl font-semibold text-slate-700 dark:text-slate-300 h-10 flex items-center justify-center lg:justify-start">
                         <span>Spesialis&nbsp;</span>
-                        <span id="typing-text" class="text-blue-600 dark:text-blue-400 border-r-2 border-blue-600 dark:border-blue-400 pr-1"></span>
+                        <span id="typing-text" class="text-emerald-600 dark:text-emerald-400 border-r-2 border-emerald-600 dark:border-emerald-400 pr-1"></span>
                     </div>
 
                     <p class="text-base sm:text-lg text-slate-600 dark:text-slate-400 max-w-2xl mx-auto lg:mx-0 leading-relaxed">
@@ -117,12 +117,12 @@
 
                     <!-- Tombol CTA -->
                     <div class="flex flex-col sm:flex-row items-center justify-center lg:justify-start gap-4 pt-2">
-                        <a href="#kontak" class="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-7 py-3.5 text-base font-semibold text-white bg-blue-600 hover:bg-blue-700 rounded-2xl shadow-lg shadow-blue-600/25 hover:shadow-blue-600/40 transition-all">
+                        <a href="#kontak" class="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-7 py-3.5 text-base font-semibold text-white bg-emerald-600 hover:bg-emerald-700 rounded-2xl shadow-lg shadow-emerald-600/25 hover:shadow-emerald-600/40 transition-all">
                             <i class="fas fa-paper-plane"></i>
                             Hubungi Saya
                         </a>
                         <button onclick="downloadCV()" class="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-7 py-3.5 text-base font-semibold text-slate-700 dark:text-slate-200 bg-white dark:bg-slate-800 hover:bg-slate-100 dark:hover:bg-slate-700 border border-slate-200 dark:border-slate-700 rounded-2xl shadow-sm transition-all">
-                            <i class="fas fa-download text-blue-600 dark:text-blue-400"></i>
+                            <i class="fas fa-download text-emerald-600 dark:text-emerald-400"></i>
                             Unduh CV (PDF)
                         </button>
                     </div>
@@ -130,13 +130,13 @@
                     <!-- Sosial Media -->
                     <div class="flex items-center justify-center lg:justify-start gap-4 pt-4">
                         <span class="text-sm text-slate-500 dark:text-slate-400">Temukan saya di:</span>
-                        <a href="https://github.com" target="_blank" rel="noopener noreferrer" aria-label="GitHub" class="w-10 h-10 rounded-xl bg-slate-100 dark:bg-slate-800 hover:bg-blue-600 hover:text-white dark:hover:bg-blue-600 flex items-center justify-center text-slate-600 dark:text-slate-300 transition-colors">
+                        <a href="https://github.com" target="_blank" rel="noopener noreferrer" aria-label="GitHub" class="w-10 h-10 rounded-xl bg-slate-100 dark:bg-slate-800 hover:bg-emerald-600 hover:text-white dark:hover:bg-emerald-600 flex items-center justify-center text-slate-600 dark:text-slate-300 transition-colors">
                             <i class="fab fa-github text-lg"></i>
                         </a>
-                        <a href="https://linkedin.com" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn" class="w-10 h-10 rounded-xl bg-slate-100 dark:bg-slate-800 hover:bg-blue-600 hover:text-white dark:hover:bg-blue-600 flex items-center justify-center text-slate-600 dark:text-slate-300 transition-colors">
+                        <a href="https://linkedin.com" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn" class="w-10 h-10 rounded-xl bg-slate-100 dark:bg-slate-800 hover:bg-emerald-600 hover:text-white dark:hover:bg-emerald-600 flex items-center justify-center text-slate-600 dark:text-slate-300 transition-colors">
                             <i class="fab fa-linkedin-in text-lg"></i>
                         </a>
-                        <a href="https://instagram.com" target="_blank" rel="noopener noreferrer" aria-label="Instagram" class="w-10 h-10 rounded-xl bg-slate-100 dark:bg-slate-800 hover:bg-blue-600 hover:text-white dark:hover:bg-blue-600 flex items-center justify-center text-slate-600 dark:text-slate-300 transition-colors">
+                        <a href="https://instagram.com" target="_blank" rel="noopener noreferrer" aria-label="Instagram" class="w-10 h-10 rounded-xl bg-slate-100 dark:bg-slate-800 hover:bg-emerald-600 hover:text-white dark:hover:bg-emerald-600 flex items-center justify-center text-slate-600 dark:text-slate-300 transition-colors">
                             <i class="fab fa-instagram text-lg"></i>
                         </a>
                     </div>
@@ -146,20 +146,20 @@
                 <div class="lg:col-span-5 flex justify-center">
                     <div class="relative w-72 h-72 sm:w-80 sm:h-80 lg:w-96 lg:h-96">
                         <!-- Dekorasi Latar -->
-                        <div class="absolute inset-0 bg-gradient-to-tr from-blue-600 to-indigo-500 rounded-3xl rotate-6 opacity-20 dark:opacity-30"></div>
-                        <div class="absolute inset-0 bg-gradient-to-bl from-cyan-500 to-blue-600 rounded-3xl -rotate-3 opacity-20 dark:opacity-30"></div>
+                        <div class="absolute inset-0 bg-gradient-to-tr from-emerald-600 to-green-500 rounded-3xl rotate-6 opacity-20 dark:opacity-30"></div>
+                        <div class="absolute inset-0 bg-gradient-to-bl from-teal-500 to-emerald-600 rounded-3xl -rotate-3 opacity-20 dark:opacity-30"></div>
                         
                         <!-- Bingkai Foto Utama -->
-                        <div class="relative w-full h-full rounded-3xl overflow-hidden bg-slate-200 dark:bg-slate-800 border-4 border-white dark:border-slate-800 shadow-2xl">
+                        <div class="relative w-full h-full rounded-3xl overflow-hidden bg-slate-200 dark:bg-slate-800 border-4 border-emerald-500/30 dark:border-emerald-500/40 shadow-2xl shadow-emerald-900/10">
                             <img src="foto.avif" 
-                                 onerror="this.src='https://placehold.co/600x600/1e293b/ffffff?text=Foto+Profil'" 
+                                 onerror="this.src='https://placehold.co/600x600/064e3b/ecfdf5?text=Foto+Profil'" 
                                  alt="Foto Profil Ardiansyah Pratama" 
                                  class="w-full h-full object-cover">
                         </div>
 
                         <!-- Kartu Mengambang: Pengalaman -->
                         <div class="absolute -bottom-5 -left-4 sm:-left-6 bg-white dark:bg-slate-900 p-4 rounded-2xl shadow-xl border border-slate-100 dark:border-slate-800 flex items-center gap-3">
-                            <div class="w-12 h-12 rounded-xl bg-blue-100 dark:bg-blue-900/50 text-blue-600 dark:text-blue-400 flex items-center justify-center text-xl font-bold">
+                            <div class="w-12 h-12 rounded-xl bg-emerald-100 dark:bg-emerald-900/50 text-emerald-600 dark:text-emerald-400 flex items-center justify-center text-xl font-bold">
                                 4+
                             </div>
                             <div>
@@ -188,7 +188,7 @@
     <section id="tentang" class="py-20 bg-white dark:bg-slate-900/50 border-y border-slate-200/60 dark:border-slate-800/60">
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
             <div class="text-center max-w-3xl mx-auto mb-16">
-                <span class="text-blue-600 dark:text-blue-400 font-semibold text-sm tracking-wider uppercase">Tentang Saya</span>
+                <span class="text-emerald-600 dark:text-emerald-400 font-semibold text-sm tracking-wider uppercase">Tentang Saya</span>
                 <h2 class="mt-2 text-3xl sm:text-4xl font-bold text-slate-900 dark:text-white">Mengubah Ide Kompleks Menjadi Solusi Digital Sederhana</h2>
             </div>
 
@@ -204,14 +204,14 @@
                     <!-- Highlight Poin -->
                     <div class="grid grid-cols-1 sm:grid-cols-2 gap-4 pt-4">
                         <div class="flex items-start gap-3 p-4 rounded-2xl bg-slate-50 dark:bg-slate-800/70 border border-slate-100 dark:border-slate-700/50">
-                            <i class="fas fa-laptop-code text-blue-600 dark:text-blue-400 text-xl mt-1"></i>
+                            <i class="fas fa-laptop-code text-emerald-600 dark:text-emerald-400 text-xl mt-1"></i>
                             <div>
                                 <h4 class="font-bold text-slate-900 dark:text-white text-sm">Kode Bersih & Terstruktur</h4>
                                 <p class="text-xs text-slate-500 dark:text-slate-400 mt-1">Mudah dipelihara dan dikembangkan di masa depan.</p>
                             </div>
                         </div>
                         <div class="flex items-start gap-3 p-4 rounded-2xl bg-slate-50 dark:bg-slate-800/70 border border-slate-100 dark:border-slate-700/50">
-                            <i class="fas fa-mobile-alt text-indigo-600 dark:text-indigo-400 text-xl mt-1"></i>
+                            <i class="fas fa-mobile-alt text-green-600 dark:text-green-400 text-xl mt-1"></i>
                             <div>
                                 <h4 class="font-bold text-slate-900 dark:text-white text-sm">Mobile-First Design</h4>
                                 <p class="text-xs text-slate-500 dark:text-slate-400 mt-1">Tampilan optimal di smartphone, tablet, maupun desktop.</p>
@@ -224,15 +224,15 @@
                 <div class="lg:col-span-6">
                     <div class="bg-slate-50 dark:bg-slate-800/80 rounded-3xl p-6 sm:p-8 border border-slate-200/70 dark:border-slate-700/70 shadow-sm space-y-6">
                         <h3 class="text-xl font-bold text-slate-900 dark:text-white flex items-center gap-2">
-                            <i class="fas fa-briefcase text-blue-600 dark:text-blue-400"></i>
+                            <i class="fas fa-briefcase text-emerald-600 dark:text-emerald-400"></i>
                             Perjalanan Karir & Pendidikan
                         </h3>
 
                         <div class="space-y-6 relative before:absolute before:inset-0 before:ml-2.5 before:-translate-x-px before:h-full before:w-0.5 before:bg-slate-200 dark:before:bg-slate-700">
                             <!-- Item 1 -->
                             <div class="relative pl-8">
-                                <span class="absolute left-0 top-1.5 w-5 h-5 rounded-full bg-blue-600 border-4 border-white dark:border-slate-800"></span>
-                                <span class="text-xs font-semibold text-blue-600 dark:text-blue-400">2023 - Sekarang</span>
+                                <span class="absolute left-0 top-1.5 w-5 h-5 rounded-full bg-emerald-600 border-4 border-white dark:border-slate-800"></span>
+                                <span class="text-xs font-semibold text-emerald-600 dark:text-emerald-400">2023 - Sekarang</span>
                                 <h4 class="text-base font-bold text-slate-900 dark:text-white">Full-Stack & Mobile Developer (Freelance)</h4>
                                 <p class="text-sm text-slate-600 dark:text-slate-400 mt-1">Membangun sistem informasi manajemen, aplikasi Android, dan otomasi Google Apps Script untuk berbagai klien UMKM dan instansi.</p>
                             </div>
@@ -261,7 +261,7 @@
     <section id="keahlian" class="py-20">
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
             <div class="text-center max-w-3xl mx-auto mb-16">
-                <span class="text-blue-600 dark:text-blue-400 font-semibold text-sm tracking-wider uppercase">Keahlian & Teknologi</span>
+                <span class="text-emerald-600 dark:text-emerald-400 font-semibold text-sm tracking-wider uppercase">Keahlian & Teknologi</span>
                 <h2 class="mt-2 text-3xl sm:text-4xl font-bold text-slate-900 dark:text-white">Tech Stack Andalan Saya</h2>
                 <p class="mt-3 text-slate-600 dark:text-slate-400">Teknologi dan kerangka kerja modern yang saya gunakan untuk merancang solusi digital berkualitas tinggi.</p>
             </div>
@@ -314,8 +314,8 @@
                 </div>
 
                 <!-- Google Apps Script -->
-                <div class="group p-6 rounded-2xl bg-white dark:bg-slate-900 border border-slate-200/80 dark:border-slate-800 hover:border-blue-500/50 dark:hover:border-blue-500/50 shadow-sm hover:shadow-md transition-all">
-                    <div class="w-12 h-12 rounded-xl bg-blue-100 dark:bg-blue-950/60 text-blue-600 flex items-center justify-center text-2xl mb-4 group-hover:scale-110 transition-transform">
+                <div class="group p-6 rounded-2xl bg-white dark:bg-slate-900 border border-slate-200/80 dark:border-slate-800 hover:border-emerald-500/50 dark:hover:border-emerald-500/50 shadow-sm hover:shadow-md transition-all">
+                    <div class="w-12 h-12 rounded-xl bg-emerald-100 dark:bg-emerald-950/60 text-emerald-600 flex items-center justify-center text-2xl mb-4 group-hover:scale-110 transition-transform">
                         <i class="fab fa-google"></i>
                     </div>
                     <h3 class="font-bold text-slate-900 dark:text-white text-lg">Google Apps Script</h3>
@@ -347,14 +347,14 @@
     <section id="proyek" class="py-20 bg-white dark:bg-slate-900/50 border-y border-slate-200/60 dark:border-slate-800/60">
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
             <div class="text-center max-w-3xl mx-auto mb-12">
-                <span class="text-blue-600 dark:text-blue-400 font-semibold text-sm tracking-wider uppercase">Portofolio Karya</span>
+                <span class="text-emerald-600 dark:text-emerald-400 font-semibold text-sm tracking-wider uppercase">Portofolio Karya</span>
                 <h2 class="mt-2 text-3xl sm:text-4xl font-bold text-slate-900 dark:text-white">Proyek Pilihan Terbaru</h2>
                 <p class="mt-3 text-slate-600 dark:text-slate-400">Pilih kategori di bawah ini untuk melihat studi kasus aplikasi yang telah saya kerjakan.</p>
             </div>
 
             <!-- Filter Kategori -->
             <div class="flex flex-wrap items-center justify-center gap-2 sm:gap-3 mb-12" id="project-filters">
-                <button data-filter="all" class="filter-btn active px-5 py-2.5 rounded-xl text-sm font-semibold bg-blue-600 text-white shadow-sm transition-all">
+                <button data-filter="all" class="filter-btn active px-5 py-2.5 rounded-xl text-sm font-semibold bg-emerald-600 text-white shadow-sm transition-all">
                     Semua
                 </button>
                 <button data-filter="webapp" class="filter-btn px-5 py-2.5 rounded-xl text-sm font-semibold bg-slate-100 dark:bg-slate-800 text-slate-700 dark:text-slate-300 hover:bg-slate-200 dark:hover:bg-slate-700 transition-all">
@@ -379,7 +379,7 @@
     <section id="kontak" class="py-20">
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
             <div class="text-center max-w-3xl mx-auto mb-16">
-                <span class="text-blue-600 dark:text-blue-400 font-semibold text-sm tracking-wider uppercase">Hubungi Saya</span>
+                <span class="text-emerald-600 dark:text-emerald-400 font-semibold text-sm tracking-wider uppercase">Hubungi Saya</span>
                 <h2 class="mt-2 text-3xl sm:text-4xl font-bold text-slate-900 dark:text-white">Mari Diskusikan Proyek Anda</h2>
                 <p class="mt-3 text-slate-600 dark:text-slate-400">Punya ide aplikasi atau butuh bantuan mengembangkan sistem informasi? Jangan ragu untuk mengirim pesan.</p>
             </div>
@@ -387,9 +387,9 @@
             <div class="grid grid-cols-1 lg:grid-cols-12 gap-10">
                 <!-- Info Kontak Kiri -->
                 <div class="lg:col-span-5 space-y-6">
-                    <div class="p-6 sm:p-8 rounded-3xl bg-gradient-to-br from-blue-600 to-indigo-700 text-white shadow-xl space-y-6">
+                    <div class="p-6 sm:p-8 rounded-3xl bg-gradient-to-br from-emerald-600 to-green-700 text-white shadow-xl space-y-6">
                         <h3 class="text-2xl font-bold">Informasi Kontak</h3>
-                        <p class="text-blue-100 text-sm leading-relaxed">
+                        <p class="text-emerald-100 text-sm leading-relaxed">
                             Saya biasanya membalas pesan dalam waktu kurang dari 24 jam kerja. Anda juga dapat menghubungi saya langsung melalui WhatsApp atau email.
                         </p>
 
@@ -399,7 +399,7 @@
                                     <i class="fas fa-envelope"></i>
                                 </div>
                                 <div>
-                                    <p class="text-xs text-blue-200">Email Resmi</p>
+                                    <p class="text-xs text-emerald-200">Email Resmi</p>
                                     <p class="font-semibold text-sm sm:text-base">halo@ardidev.id</p>
                                 </div>
                             </div>
@@ -409,7 +409,7 @@
                                     <i class="fab fa-whatsapp"></i>
                                 </div>
                                 <div>
-                                    <p class="text-xs text-blue-200">WhatsApp / Telepon</p>
+                                    <p class="text-xs text-emerald-200">WhatsApp / Telepon</p>
                                     <p class="font-semibold text-sm sm:text-base">+62 812-3456-7890</p>
                                 </div>
                             </div>
@@ -419,7 +419,7 @@
                                     <i class="fas fa-map-marker-alt"></i>
                                 </div>
                                 <div>
-                                    <p class="text-xs text-blue-200">Lokasi</p>
+                                    <p class="text-xs text-emerald-200">Lokasi</p>
                                     <p class="font-semibold text-sm sm:text-base">Pontianak, Kalimantan Barat, Indonesia</p>
                                 </div>
                             </div>
@@ -442,19 +442,19 @@
                             <div>
                                 <label for="name" class="block text-sm font-medium text-slate-700 dark:text-slate-300 mb-2">Nama Lengkap <span class="text-red-500">*</span></label>
                                 <input type="text" id="name" name="name" required placeholder="Masukkan nama Anda"
-                                    class="w-full px-4 py-3 rounded-xl bg-slate-50 dark:bg-slate-800 border border-slate-200 dark:border-slate-700 text-slate-900 dark:text-white focus:outline-none focus:ring-2 focus:ring-blue-500 transition-all">
+                                    class="w-full px-4 py-3 rounded-xl bg-slate-50 dark:bg-slate-800 border border-slate-200 dark:border-slate-700 text-slate-900 dark:text-white focus:outline-none focus:ring-2 focus:ring-emerald-500 transition-all">
                             </div>
                             <div>
                                 <label for="email" class="block text-sm font-medium text-slate-700 dark:text-slate-300 mb-2">Alamat Email <span class="text-red-500">*</span></label>
                                 <input type="email" id="email" name="email" required placeholder="nama@email.com"
-                                    class="w-full px-4 py-3 rounded-xl bg-slate-50 dark:bg-slate-800 border border-slate-200 dark:border-slate-700 text-slate-900 dark:text-white focus:outline-none focus:ring-2 focus:ring-blue-500 transition-all">
+                                    class="w-full px-4 py-3 rounded-xl bg-slate-50 dark:bg-slate-800 border border-slate-200 dark:border-slate-700 text-slate-900 dark:text-white focus:outline-none focus:ring-2 focus:ring-emerald-500 transition-all">
                             </div>
                         </div>
 
                         <div>
                             <label for="subject" class="block text-sm font-medium text-slate-700 dark:text-slate-300 mb-2">Jenis Layanan / Subjek</label>
                             <select id="subject" name="subject"
-                                class="w-full px-4 py-3 rounded-xl bg-slate-50 dark:bg-slate-800 border border-slate-200 dark:border-slate-700 text-slate-900 dark:text-white focus:outline-none focus:ring-2 focus:ring-blue-500 transition-all">
+                                class="w-full px-4 py-3 rounded-xl bg-slate-50 dark:bg-slate-800 border border-slate-200 dark:border-slate-700 text-slate-900 dark:text-white focus:outline-none focus:ring-2 focus:ring-emerald-500 transition-all">
                                 <option value="Pembuatan Website / Web App">Pembuatan Website / Web App</option>
                                 <option value="Sistem Informasi Instansi / Perusahaan">Sistem Informasi Instansi / Perusahaan</option>
                                 <option value="Pengembangan Aplikasi Mobile Android">Pengembangan Aplikasi Mobile Android</option>
@@ -466,10 +466,10 @@
                         <div>
                             <label for="message" class="block text-sm font-medium text-slate-700 dark:text-slate-300 mb-2">Detail Pesan <span class="text-red-500">*</span></label>
                             <textarea id="message" name="message" rows="4" required placeholder="Ceritakan kebutuhan proyek Anda secara singkat..."
-                                class="w-full px-4 py-3 rounded-xl bg-slate-50 dark:bg-slate-800 border border-slate-200 dark:border-slate-700 text-slate-900 dark:text-white focus:outline-none focus:ring-2 focus:ring-blue-500 transition-all"></textarea>
+                                class="w-full px-4 py-3 rounded-xl bg-slate-50 dark:bg-slate-800 border border-slate-200 dark:border-slate-700 text-slate-900 dark:text-white focus:outline-none focus:ring-2 focus:ring-emerald-500 transition-all"></textarea>
                         </div>
 
-                        <button type="submit" id="submit-btn" class="w-full py-3.5 px-6 rounded-xl bg-blue-600 hover:bg-blue-700 text-white font-semibold shadow-lg shadow-blue-600/25 flex items-center justify-center gap-2 transition-all">
+                        <button type="submit" id="submit-btn" class="w-full py-3.5 px-6 rounded-xl bg-emerald-600 hover:bg-emerald-700 text-white font-semibold shadow-lg shadow-emerald-600/25 flex items-center justify-center gap-2 transition-all">
                             <i class="fas fa-paper-plane"></i>
                             <span>Kirim Pesan Sekarang</span>
                         </button>
@@ -486,7 +486,7 @@
                 &copy; <span id="current-year"></span> <strong class="text-slate-800 dark:text-slate-200">ArdiDev</strong>. Seluruh hak cipta dilindungi.
             </p>
             <div class="flex items-center gap-6 text-sm text-slate-500 dark:text-slate-400">
-                <a href="#beranda" class="hover:text-blue-600 dark:hover:text-blue-400 transition-colors">Kembali ke Atas <i class="fas fa-arrow-up ml-1"></i></a>
+                <a href="#beranda" class="hover:text-emerald-600 dark:hover:text-emerald-400 transition-colors">Kembali ke Atas <i class="fas fa-arrow-up ml-1"></i></a>
             </div>
         </div>
     </footer>
@@ -500,7 +500,7 @@
                 <button onclick="closeModal()" aria-label="Tutup Modal" class="absolute top-4 right-4 w-10 h-10 rounded-full bg-slate-900/60 hover:bg-slate-900 text-white flex items-center justify-center transition-colors">
                     <i class="fas fa-times"></i>
                 </button>
-                <span id="modal-category" class="absolute bottom-4 left-4 px-3 py-1 rounded-lg text-xs font-semibold bg-blue-600 text-white shadow">
+                <span id="modal-category" class="absolute bottom-4 left-4 px-3 py-1 rounded-lg text-xs font-semibold bg-emerald-600 text-white shadow">
                     Kategori
                 </span>
             </div>
@@ -537,7 +537,7 @@
                     <button onclick="closeModal()" class="px-5 py-2.5 rounded-xl bg-slate-100 dark:bg-slate-800 hover:bg-slate-200 dark:hover:bg-slate-700 text-slate-700 dark:text-slate-200 font-semibold text-sm transition-colors">
                         Tutup
                     </button>
-                    <a id="modal-demo-link" href="#kontak" onclick="closeModal()" class="px-5 py-2.5 rounded-xl bg-blue-600 hover:bg-blue-700 text-white font-semibold text-sm flex items-center justify-center gap-2 transition-colors">
+                    <a id="modal-demo-link" href="#kontak" onclick="closeModal()" class="px-5 py-2.5 rounded-xl bg-emerald-600 hover:bg-emerald-700 text-white font-semibold text-sm flex items-center justify-center gap-2 transition-colors">
                         <i class="fas fa-external-link-alt"></i>
                         Minta Demo / Konsultasi Serupa
                     </a>
@@ -762,12 +762,12 @@
                                  onerror="this.src='https://placehold.co/600x400/1e293b/ffffff?text=Preview+Proyek'" 
                                  alt="${project.title}" 
                                  class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
-                            <span class="absolute top-4 left-4 px-3 py-1 rounded-xl text-xs font-semibold bg-white/90 dark:bg-slate-900/90 text-blue-600 dark:text-blue-400 backdrop-blur-sm shadow-sm">
+                            <span class="absolute top-4 left-4 px-3 py-1 rounded-xl text-xs font-semibold bg-white/90 dark:bg-slate-900/90 text-emerald-600 dark:text-emerald-400 backdrop-blur-sm shadow-sm">
                                 ${project.categoryLabel}
                             </span>
                         </div>
                         <div class="p-6">
-                            <h3 class="text-xl font-bold text-slate-900 dark:text-white group-hover:text-blue-600 dark:group-hover:text-blue-400 transition-colors">
+                            <h3 class="text-xl font-bold text-slate-900 dark:text-white group-hover:text-emerald-600 dark:group-hover:text-emerald-400 transition-colors">
                                 ${project.title}
                             </h3>
                             <p class="mt-2 text-sm text-slate-600 dark:text-slate-400 line-clamp-3 leading-relaxed">
@@ -779,7 +779,7 @@
                         <div class="flex flex-wrap gap-1.5">
                             ${techBadges}
                         </div>
-                        <button onclick="openModal(${project.id})" class="w-full py-2.5 px-4 rounded-xl bg-white dark:bg-slate-800 hover:bg-blue-600 dark:hover:bg-blue-600 text-slate-800 dark:text-slate-200 hover:text-white border border-slate-200 dark:border-slate-700 hover:border-blue-600 font-semibold text-sm flex items-center justify-center gap-2 transition-all">
+                        <button onclick="openModal(${project.id})" class="w-full py-2.5 px-4 rounded-xl bg-white dark:bg-slate-800 hover:bg-emerald-600 dark:hover:bg-emerald-600 text-slate-800 dark:text-slate-200 hover:text-white border border-slate-200 dark:border-slate-700 hover:border-emerald-600 font-semibold text-sm flex items-center justify-center gap-2 transition-all">
                             <span>Lihat Detail Proyek</span>
                             <i class="fas fa-arrow-right text-xs"></i>
                         </button>
@@ -793,11 +793,11 @@
         filterBtns.forEach(btn => {
             btn.addEventListener('click', () => {
                 filterBtns.forEach(b => {
-                    b.classList.remove('bg-blue-600', 'text-white', 'shadow-sm');
+                    b.classList.remove('bg-emerald-600', 'text-white', 'shadow-sm');
                     b.classList.add('bg-slate-100', 'dark:bg-slate-800', 'text-slate-700', 'dark:text-slate-300');
                 });
                 btn.classList.remove('bg-slate-100', 'dark:bg-slate-800', 'text-slate-700', 'dark:text-slate-300');
-                btn.classList.add('bg-blue-600', 'text-white', 'shadow-sm');
+                btn.classList.add('bg-emerald-600', 'text-white', 'shadow-sm');
 
                 const filterValue = btn.getAttribute('data-filter');
                 renderProjects(filterValue);
@@ -825,7 +825,7 @@
 
             const tagsContainer = document.getElementById('modal-tags');
             tagsContainer.innerHTML = project.tech.map(t => 
-                `<span class="px-3 py-1 rounded-xl text-xs font-semibold bg-blue-50 dark:bg-blue-950/60 text-blue-600 dark:text-blue-400 border border-blue-200 dark:border-blue-800">${t}</span>`
+                `<span class="px-3 py-1 rounded-xl text-xs font-semibold bg-emerald-50 dark:bg-emerald-950/60 text-emerald-600 dark:text-emerald-400 border border-emerald-200 dark:border-emerald-800">${t}</span>`
             ).join('');
 
             modal.classList.remove('hidden');
@@ -858,7 +858,7 @@
             
             const bgColor = type === 'success' 
                 ? 'bg-emerald-600 text-white' 
-                : 'bg-blue-600 text-white';
+                : 'bg-green-700 text-white';
             const icon = type === 'success' 
                 ? 'fa-check-circle' 
                 : 'fa-info-circle';
